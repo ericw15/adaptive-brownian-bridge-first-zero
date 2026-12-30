@@ -13,7 +13,6 @@ The search stops when it rejects a step no longer than the tolerance $\delta$. A
 ## Installing and running
 
 ```bash
-git clone <this repository>
 cd brownian-first-zero
 pip install -e ".[test]"
 pytest
